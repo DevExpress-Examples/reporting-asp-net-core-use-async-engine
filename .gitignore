@@ -308,3 +308,9 @@ TesterMetadata.xml
 
 # Backup files
 .bak
+
+# Local npm settings, lock file, backups, generated bundles
+.npmrc
+package-lock.json
+*.bak
+**/wwwroot/css/ace/
